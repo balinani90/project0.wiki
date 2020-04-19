@@ -1,4 +1,4 @@
-![](![angela1](https://user-images.githubusercontent.com/63937783/79684162-d5e1b900-8261-11ea-9d1c-2027803b3af1.jpg))
+![angela1](https://user-images.githubusercontent.com/63937783/79684306-c44ce100-8262-11ea-987e-59946ded4bb8.jpg)
 ![estes1](https://user-images.githubusercontent.com/63937783/79684209-2bb66100-8262-11ea-8e0b-4331cd33d62f.jpg)
 ![lolita1](https://user-images.githubusercontent.com/63937783/79684210-2fe27e80-8262-11ea-832b-39be5e5291d0.jpg)
 ![BlessingofMoonGoddess1](https://user-images.githubusercontent.com/63937783/79684219-4092f480-8262-11ea-9b97-a819261c659f.jpg)
